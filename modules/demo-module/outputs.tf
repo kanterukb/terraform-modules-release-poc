@@ -5,5 +5,5 @@ output "module_version" {
 
 output "greeting" {
   description = "A greeting that shows the input reached the module."
-  value       = "Hello, ${var.name}, from demo-module"
+  value       = "Hello, ${var.name}, from demo-module!"
 }
