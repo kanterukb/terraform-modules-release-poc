@@ -7,3 +7,7 @@ output "greeting" {
   description = "A greeting that shows the input reached the module."
   value       = "Hello, ${var.name}, from demo-module!"
 }
+output "upper_name" {
+  description = "The name input in upper case."
+  value       = upper(var.name)
+}
