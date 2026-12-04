@@ -5,9 +5,9 @@ output "module_version" {
 
 output "greeting" {
   description = "A greeting that shows the input reached the module."
-  value       = "Hello, ${var.name}, from demo-module!"
+  value       = "Hello, ${var.user_name}, from demo-module!"
 }
 output "upper_name" {
   description = "The name input in upper case."
-  value       = upper(var.name)
+  value       = upper(var.user_name)
 }
