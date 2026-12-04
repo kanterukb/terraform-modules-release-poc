@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/kanterukb/terraform-modules-release-poc/compare/demo-module-v1.0.0...demo-module-v1.0.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **demo-module:** fix greeting text ([#4](https://github.com/kanterukb/terraform-modules-release-poc/issues/4)) ([0cfe954](https://github.com/kanterukb/terraform-modules-release-poc/commit/0cfe95400c96a56f22c7b9609e3ef4a9f55ef6cd))
+
 ## 1.0.0 (2026-12-04)
 
 
