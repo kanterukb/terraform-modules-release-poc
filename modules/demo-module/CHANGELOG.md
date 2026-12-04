@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/kanterukb/terraform-modules-release-poc/compare/demo-module-v1.1.0...demo-module-v2.0.0) (2026-12-04)
+
+
+### ⚠ BREAKING CHANGES
+
+* **demo-module:** rename name input to user_name ([#8](https://github.com/kanterukb/terraform-modules-release-poc/issues/8))
+
+### Features
+
+* **demo-module:** rename name input to user_name ([#8](https://github.com/kanterukb/terraform-modules-release-poc/issues/8)) ([1c57cad](https://github.com/kanterukb/terraform-modules-release-poc/commit/1c57cadfc979545c6f82a1fd7b5c17031c242bc1))
+
 ## [1.1.0](https://github.com/kanterukb/terraform-modules-release-poc/compare/demo-module-v1.0.1...demo-module-v1.1.0) (2026-12-04)
 
 

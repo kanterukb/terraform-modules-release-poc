@@ -8,7 +8,7 @@ A module with no resources and no providers, used to try per-module releases wit
 
 ```hcl
 module "demo" {
-  source = "git::https://github.com/kanterukb/terraform-modules-release-poc.git//modules/demo-module?ref=demo-module-v1.1.0"
+  source = "git::https://github.com/kanterukb/terraform-modules-release-poc.git//modules/demo-module?ref=demo-module-v2.0.0"
 
   user_name = "SDP"
 }
