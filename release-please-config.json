@@ -7,6 +7,12 @@
       "release-type": "simple",
       "initial-version": "1.0.0",
       "extra-files": ["outputs.tf", "README.md"]
+    },
+    "modules/other-module": {
+      "component": "other-module",
+      "release-type": "simple",
+      "initial-version": "1.0.0",
+      "extra-files": ["outputs.tf", "README.md"]
     }
   }
 }
