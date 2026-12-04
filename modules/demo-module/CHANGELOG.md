@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/kanterukb/terraform-modules-release-poc/compare/demo-module-v1.0.1...demo-module-v1.1.0) (2026-12-04)
+
+
+### Features
+
+* **demo-module:** add upper_name output ([#6](https://github.com/kanterukb/terraform-modules-release-poc/issues/6)) ([0b548cc](https://github.com/kanterukb/terraform-modules-release-poc/commit/0b548cccc02c10cdd68bda29f74ea76a388459f6))
+
 ## [1.0.1](https://github.com/kanterukb/terraform-modules-release-poc/compare/demo-module-v1.0.0...demo-module-v1.0.1) (2026-12-04)
 
 
