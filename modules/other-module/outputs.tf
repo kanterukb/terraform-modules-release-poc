@@ -1,6 +1,6 @@
 output "module_version" {
   description = "Version of this module. release-please sets it in every release PR, so a consumer can see which release it fetched."
-  value       = "1.0.0" # x-release-please-version
+  value       = "1.0.1" # x-release-please-version
 }
 
 output "greeting" {
